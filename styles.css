@@ -1,0 +1,306 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #fff;
+  color: #111;
+  line-height: 1.6;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px;
+  background: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+header img {
+  height: 60px;
+  width: 60px;
+}
+header h1 {
+  font-size: 24px;
+  color: #0166b1;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav li {
+  margin-left: 30px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #0166b1;
+  transition-duration: 500ms;
+}
+
+/* hero section css */
+
+.hero {
+  background: url(images/header2.jpg) no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+/* quick nav links css */
+
+.Quick-nav {
+  padding: 80px 60px;
+  text-align: center;
+}
+.Quick-nav h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #0166b1;
+}
+.Quick-nav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+.Quick-nav-card {
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Quick-nav-card img {
+  width: 60px;
+  height: 60pxpx;
+  object-fit: cover;
+}
+.Quick-nav-card h3 {
+  margin: 15px 0;
+  color: #111;
+}
+.Quick-nav-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #090808;
+  color: #0f0e0e;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.Quick-nav-btn:hover {
+  background: #0e0e0e;
+  color: #f8f6f6;
+  transition-duration: 500ms;
+}
+
+/*models section css*/
+
+.models {
+  display: flex;
+  flex-direction: column;
+}
+.models h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #0166b1;
+}
+.model {
+  position: relative;
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 60px;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.model::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.1));
+  z-index: 0;
+}
+
+.model-content {
+  position: relative;
+  z-index: 1;
+  max-width: 500px;
+}
+
+.model-content h4 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+.model-content h2 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.model-content p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background: #fff;
+  color: #000;
+  transition-duration: 500ms;
+}
+
+/* Special Offers Section */
+.special-offer {
+  background-color: #fff;
+  padding: 80px 40px;
+}
+
+.offer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.offer-image img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.offer-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.offer-content h2 {
+  font-size: 2rem;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.offer-content p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.offer-link {
+  color: #000000;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.offer-link:hover {
+  color: #0166b1;
+  text-decoration: underline;
+}
+
+/* Test Drive Section css */
+.test-drive {
+  background: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.test-drive h2 {
+  font-size: 2rem;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.test-drive p {
+  color: #555;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+.test-drive-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 0px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.test-drive-form input,
+.test-drive-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.test-drive-form button {
+  background: white;
+  color: rgb(0, 0, 0);
+  border: 1px solid;
+  padding: 14px 30px;
+
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.test-drive-form button:hover {
+  background: #000000;
+  color: white;
+}
+
+/* Footer section css */
+footer {
+  background: #000;
+  color: #fff;
+
+  padding: 20px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
